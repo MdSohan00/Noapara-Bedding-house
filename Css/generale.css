@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap');
+
+
+* {
+    font-family: Roboto, Arial;
+    margin: 0;
+    
+}
+body {
+    padding-top: 60px; /* Adjust for fixed header */
+    padding-left: 72px; /* Adjust for fixed sidebar */
+    padding-right: 24px; /* Adjust for right margin */
+    background-color: hsl(0, 0%, 95%);
+}
